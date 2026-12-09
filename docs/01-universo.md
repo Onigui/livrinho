@@ -5,7 +5,7 @@
 
 ## Conceito Central
 - **Mundo Duplo:** Metrópoles modernas sobrepostas ao **Véu Abissal**, dimensão oculta invisível para humanos comuns.
-- **Kaelis (sing. Kael):** Humanos que despertaram a sensibilidade espiritual, enxergam o Véu e empunham Vínclios.
+- **Kaelis:** Humanos que despertaram a sensibilidade espiritual, enxergam o Véu e empunham Vínclios.
 - **Máculas:** Abominações nascidas de almas humanas corrompidas por arrependimentos ou obsessões extremas. Possuem classes, níveis e evoluções catalogadas pelas Academias.
 - **Pacto de Silêncio Global:** Governos e Academias encobrem incidentes do Véu como desastres naturais ou acidentes urbanos, pois o medo coletivo da humanidade alimenta e multiplica as Máculas. *(Gatilhado no arco final quando os vilões quebram o sigilo e mergulham o mundo no caos).*
 
